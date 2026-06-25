@@ -1,0 +1,205 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER SECTION
+    Contains logo and navigation links -->
+
+<header>
+    <div class="container navbar">
+        <!--Website logo / brand name-->
+        <div class="logo">My Portfolio</div>
+
+        <!--Navigation Menu-->
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#Home">Home</a></li>
+                <li><a href="#About">About</a></li>
+                <li><a href="#Skills">Skiils</a></li>
+                <li><a href="#Projects">Projects</a></li>
+                <li><a href="Contacts">Contacts</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+<!-- --------------------------------------------------------------------------------- -->
+    <!-- HERO SECTION
+     Introduction part of the Portfolio-->
+     <section class="hero" id="home">
+        <div class="container hero-content">
+
+     <!--Left side: Text Content-->
+     <div class="hero-text">
+        <h1>Hello, I am <span>Ngor Agook K.</span></h1>
+        <p> I Am Passionate front-end web developer who creates clean, responsive
+            and modern websites using HTML, CSS and JavaScript.
+        </p>
+
+        
+     <!--Call-to-action buttons-->
+     <div class="hero-buttons">
+      <a href="Project" class="btn btn-primary">View My Work</a>
+      <a href="contacts" class="btn btn-secondary">Hire Me</a>
+     </div>
+     </div>
+
+     <!--Right side: Portfolio Card-->
+     <div class="hero-image">
+     <div class="Portfolio-card">
+        <img
+        src="Image/ngor.jpeg" alt="Profile Photo">
+        <h3>Ngor Agook Kuol</h3>
+        <P>Front-End Developer</P>
+     </div>
+     </div>
+
+        </div>
+     </section>
+
+<!-- --------------------------------------------------------------------------------- -->
+
+     <!--ABOUT SECTION
+     introduces the preson-->
+     <section id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            
+     <!--About Card 1-->
+     <div class="about-box">
+        <h3>Who Am I</h3>
+        <P>I am a creative and detailed-oriented web developer with a strong interest in designing user-friendly websites. 
+            I enjoy turning ideas into beautiful and functional digital experience</P>
+
+     </div>
+
+     <!--About Card 2-->
+     <div class="about-box">
+     <h3>My Goals</h3>
+     <P>
+        My goal is to build an impactful website, improve my coding skills,
+        and help businesses and individuals grow through technology.
+     </P>
+     </div>
+        </div>
+        </div>
+     </section>
+<!-- --------------------------------------------------------------------------------- -->
+
+     <!--SKILLS SECTION
+     Shows technology or strengths-->
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+        <div class="skills-box">
+            <h3>Technologies Which I Use</h3>
+        </div>  
+        <div class="skills-grid">
+        <div class="skills-items">HTML</div>
+        <div class="skills-items">CSS</div>
+        <div class="skills-items">JavaScript</div>
+        <div class="skills-items">Responsive Design</div>
+        <div class="skills-items">Git & Github</div>
+        <div class="skills-items">UI Design Basics</div>
+        </div>
+        </div>
+    </section>
+<!-- --------------------------------------------------------------------------------- -->
+
+    <!--PROJECT SECTION
+    Display simple project-->
+<section class="projects">
+    <div class="Container">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-grid">
+
+    <!--Project card 1-->
+    <div class="project-card">
+    <img
+    src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" 
+    alt="Bussines website"
+    />
+    <h3>Business Websitge</h3>
+    <p>
+        A modern landing page for bussines with respomnsive layout and clean styling.
+    </p>
+    <a href="#" clas="project link">View Project</a>
+    </div>
+    
+    <!--Project card 2-->
+    <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="project portfolio"
+       />
+       <h3>Portfolio Website</h3> 
+       <p>
+        A personal Portfolio Website showing profile, skills and projects. 
+       </p>
+       <a href="#">View Project</a>
+    </div>
+
+    <!--Project card 3-->
+    <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=800&q=80" alt="project portfolio"
+       />
+       <h3>Startup Website</h3> 
+       <p>
+        A respomnsive homepage designed for a tech Startup with strong call-to-actions.
+       </p>
+       <a href="#">View Project</a>
+    </div>
+        </div>
+    </div>
+</section>
+
+<!-- --------------------------------------------------------------------------------- -->
+
+    <!--CONTACT SECTION
+    Contacts details and availability-->
+    <section id="Contacts">
+        <div class="container contacts-wrapper">
+            <h2 class="section-title">Contact Me</h2> 
+                <div class="contact-card">
+                    <h3>Let's Work Together</h3>
+                    <p>
+                     I am available for freelance work, collaboration and web development opportunities 
+                    </p>
+                </div>
+                <div class="contacts-info">
+                    <div class="contacts-item">
+                        <strong>Email:</strong>
+                        <p>ngoragook@gmail.com</p>
+                    </div>
+                    <div class="contacts-item">
+                        <strong>Phone:</strong>
+                        <p>+211 924 107 333</p>
+                    </div>
+                    <div class="contacts-item">
+                        <strong>Location:</strong>
+                        <p>Juba - South Sudan</p>
+                    </div>
+                    <div class="contacts-item">
+                        <strong>Github:</strong>
+                        <p>Github.com/Ngor-Agook</p>
+                    </div>
+                    
+                </div>
+        </div>
+    </section>
+<!-- --------------------------------------------------------------------------------- -->
+
+
+    <!--FOOTER SECTION
+    Bottom part of the website-->
+    <footer>
+        <div class="container">
+            <p>© 2026 Ngor Agook. All Rights Reserved</p>
+        </div>
+    </footer>
+</body>
+</html>
